@@ -2,14 +2,16 @@
 <html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101214"><link rel="manifest" href="app.webmanifest"><link rel="icon" href="icone.png"><link rel="apple-touch-icon" href="icone.png"><title>Pista Segura</title>
 <style>
 :root{color-scheme:dark;font-family:Inter,system-ui,sans-serif;background:#101214;color:#f5f2ec;--orange:#ffad50;--muted:#b4b7ba;--line:#34383b}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% 0,#30241b 0,transparent 43%),#101214;min-height:100dvh}main{max-width:1120px;margin:auto;padding:20px clamp(16px,4vw,48px) 28px}header{display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:20px;font-size:.95rem;font-weight:850;letter-spacing:.13em}header span{display:grid;place-items:center;width:42px;height:42px;background:var(--orange);color:#23150b;border-radius:10px;font-size:1.3rem}h1,h2,p{margin:0 0 10px}h1{font-size:clamp(1.7rem,4vw,2.55rem);line-height:1.03;letter-spacing:-.055em}p,small{color:var(--muted);line-height:1.5}label{display:block;margin:18px 0 7px;font-weight:650}input,button{font:inherit;border:1px solid #484b4e;border-radius:9px;padding:11px 13px;min-height:44px}input{width:100%;background:#141719;margin-bottom:10px}button{cursor:pointer;color:inherit;background:#26292b;font-weight:650}button:hover:not(:disabled){border-color:#ec9e52}button:disabled{opacity:.43;cursor:default}button[aria-pressed=true],.primary{background:var(--orange);color:#26170d;border-color:var(--orange);font-weight:800}.row{display:flex;gap:8px;margin-top:10px}.row button{flex:1;min-width:0}.tools{display:grid;grid-template-columns:repeat(4,1fr)}.tools button{padding:6px 3px;font-size:.83rem;display:grid;justify-items:center;gap:2px;min-height:64px}.tools canvas{width:32px;height:32px;pointer-events:none}.board{position:relative;overflow:hidden;border-radius:12px;border:1px solid #57554b;background:#293125;box-shadow:0 18px 35px #0005}.board canvas{display:block;width:100%;height:auto}.grid{position:absolute;inset:0 9.52%;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(8,1fr)}.grid button{touch-action:manipulation;min-height:0;border:1px solid #ffffff1c;border-radius:0;background:transparent;padding:0}.grid button:hover:not(:disabled){background:#ffb45824;border:1px solid #ffb45888}.grid button:focus-visible{outline:2px solid var(--orange);outline-offset:-3px}.grid button:disabled{opacity:1;border-color:#ffffff0b}.hint{font-size:.88rem;margin:10px 0}.tag{font-size:.79rem;color:var(--orange);font-weight:800;letter-spacing:.10em;text-transform:uppercase;margin-bottom:10px}.result{margin-top:14px;padding:15px;background:#141618;border:1px solid #51402d;border-radius:10px}.result ul{margin:8px 0 12px;padding-left:20px;color:#dadddf}footer{margin-top:18px;color:#a5a7a8;font-size:.79rem;line-height:1.5}.card{background:#1d2022;border:1px solid var(--line);border-radius:16px;padding:clamp(14px,3vw,26px)}.layout{display:grid;gap:16px}.controls{min-width:0}.map-caption{display:flex;justify-content:space-between;gap:6px;color:#d0c6b6;font-size:.72rem;font-weight:750;letter-spacing:.055em;margin:0 0 7px}.secondary button{background:transparent;font-size:.85rem}.hero{display:grid;gap:20px}.hero-copy{align-self:center}.hero h1{font-size:clamp(2.8rem,8vw,5.7rem);max-width:8ch}.hero .primary{width:100%}.hero-art{position:relative;overflow:hidden;border-radius:12px;border:1px solid #5a4a39;background:#33352c;aspect-ratio:1.48}.hero-art canvas{width:100%;height:100%;display:block}.hero-art figcaption{position:absolute;bottom:10px;left:11px;font-size:.72rem;font-weight:850;background:#171a19dc;border:1px solid #978571;padding:5px 8px;border-radius:5px}figure{margin:0}[hidden]{display:none!important}@media(min-width:760px){.hero{grid-template-columns:.8fr 1.2fr;gap:32px}.hero-art{aspect-ratio:1.15}.layout{grid-template-columns:minmax(0,1.35fr) minmax(300px,1fr);gap:26px}.controls{padding:4px 0}.board{max-height:none}}@media(max-width:759px){.hero-art{order:-1}.controls{display:contents}.layout{gap:10px}.brief{grid-row:1}.tools-wrap{grid-row:2}.map-wrap{grid-row:3}.actions{grid-row:4}header{padding-bottom:12px;margin-bottom:12px}.hero h1{max-width:none}.card{padding:13px}}
+
+:root{background:#0b141b;color:#edf5f7;--orange:#ffc266;--muted:#aabdc6;--line:#293d49;--cyan:#8fe0d3}body{background:radial-gradient(ellipse at 85% -15%,#1a3a45 0,transparent 54%),#0b141b}header{border-color:#314650;letter-spacing:.12em}header span{color:#092023;background:var(--cyan);position:relative;overflow:hidden;font-size:0}header span:before,header span:after{content:'';position:absolute;top:10px;width:8px;height:24px;border-radius:2px;background:#17373c;transform:skewX(-20deg)}header span:before{left:12px}header span:after{left:22px}header .mast-name{display:grid;gap:2px}header small{font-size:.63rem;letter-spacing:.085em;color:#94b2be;font-weight:750}h1{letter-spacing:-.045em}.card{background:#13232d;border-color:#29424d;box-shadow:0 18px 54px #03080c43}.hero-art{border-color:#4c665d;box-shadow:0 18px 44px #07101870}.hero h1{max-width:9ch}.tag{color:var(--cyan);letter-spacing:.115em}input,button{border-color:#3a535f}input{background:#0c1922}button{background:#1a303b}.tools button[aria-pressed=true]{box-shadow:inset 0 -3px #a15b24}.primary{box-shadow:0 3px 0 #99602b}.board{border-color:#59736a;box-shadow:none}.map-wrap{min-width:0}.map-caption{color:#cddce1;font-size:.73rem;letter-spacing:.035em;align-items:center}.map-caption strong{display:flex;align-items:center;gap:6px}.map-caption strong:before{content:'';width:6px;height:6px;border-radius:50%;background:var(--cyan);box-shadow:0 0 8px #8fe0d399}.grid button{border-color:#ffffff12}.grid button:active:not(:disabled){background:#ffc26627}.brief p{margin-bottom:0}.tools-wrap .hint{margin:7px 0 0}.actions .hint{margin:3px 0;color:#b9cbd3}.actions .row{margin-top:8px}.actions .utility{flex:0 0 auto;font-size:.82rem}.result{background:#0d1e27;border-color:#3b635f}.result h2{font-size:clamp(1.5rem,5vw,2.2rem);margin-bottom:8px}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0 10px}.metrics div{background:#1b323b;border:1px solid #385863;border-radius:8px;padding:8px 6px;text-align:center;font-size:.72rem;color:#c4d5dc}.metrics strong{display:block;font-size:1.25rem;color:var(--cyan);line-height:1.1;margin-bottom:3px}.runbar{height:4px;background:#2b4550;border-radius:4px;overflow:hidden;margin:6px 0;display:none}.runbar.on{display:block}.runbar span{display:block;height:100%;width:100%;transform:scaleX(0);transform-origin:left;background:var(--cyan)}@media(max-width:759px){main{padding:13px 12px 18px}header{padding-bottom:9px;margin-bottom:10px}header span{width:36px;height:36px}header span:before,header span:after{top:8px;height:20px}header span:before{left:10px}header span:after{left:19px}.layout{gap:8px}.tag{margin-bottom:5px}.brief h1{margin-bottom:5px}.brief p{font-size:.88rem}.tools{margin-top:2px}.tools button{min-height:53px;padding:4px 2px}.tools canvas{height:26px;width:26px}.tools-wrap .hint{font-size:.76rem}.map-caption{margin-bottom:5px}.board{border-radius:9px}.hero h1{max-width:none}.actions .row button{font-size:.84rem}}
 </style>
-<main><header><span aria-hidden="true">╎</span> PISTA SEGURA</header>
+<main><header><span aria-hidden="true"></span><div class="mast-name">PISTA SEGURA<small>SIMULADOR DE SINALIZAÇÃO</small></div></header>
 <section id="entrada" class="card hero"><div class="hero-copy"><div class="tag">Treinamento rodoviário</div><h1>Sinalize a rodovia</h1><p>Organize a sinalização de uma ocorrência e veja como o tráfego reage.</p><form id="login"><label for="nome">Nome do jogador</label><input id="nome" required maxlength="40" autocomplete="given-name" placeholder="Digite seu nome"><button class="primary">Começar treino</button></form></div><figure class="hero-art"><canvas id="capa" width="600" height="466" aria-hidden="true"></canvas><figcaption>Vista aérea da operação</figcaption></figure></section>
 <section id="jogo" class="card" hidden><div class="layout">
-<div class="map-wrap"><div class="map-caption"><span>RODOVIA · VISTA AÉREA</span><span>↑ SENTIDO DO TRÁFEGO</span></div><div class="board"><canvas id="mapa" width="1000" height="840" aria-hidden="true"></canvas><div id="grid" class="grid" aria-label="Posições de sinalização"></div></div></div>
+<div class="map-wrap"><div class="map-caption"><strong id="map-state">RODOVIA EM OPERAÇÃO</strong><span>↑ SENTIDO DO TRÁFEGO</span></div><div class="board"><canvas id="mapa" width="1000" height="840" aria-hidden="true"></canvas><div id="grid" class="grid" aria-label="Posições de sinalização"></div></div></div>
 <div class="controls"><div class="brief"><div class="tag" id="fase"></div><h1 id="titulo"></h1><p id="cenario"></p></div>
-<div class="tools-wrap"><div class="row tools" id="tools"><button data-tool="alerta" aria-pressed="true">Placa</button><button data-tool="cones" aria-pressed="false">Cones</button><button data-tool="viatura" aria-pressed="false">Viatura</button><button data-tool="apagar" aria-pressed="false">Apagar</button></div><p class="hint">Selecione Cones e toque na pista para colocar um por vez.</p></div>
-<div class="actions"><p id="status" class="hint" role="status"></p><div class="row"><button id="limpar">Limpar</button><button id="simular" class="primary">Testar trânsito</button></div><section id="resultado" class="result" aria-live="polite" hidden><h2 id="pontos"></h2><ul id="dicas"></ul><div class="row"><button id="ajustar">Ajustar e repetir</button><button id="proxima" class="primary">Próxima fase</button></div></section><div class="row secondary"><button id="anterior">Fase anterior</button><button id="trocar">Trocar jogador</button></div></div>
+<div class="tools-wrap"><div class="row tools" id="tools"><button data-tool="alerta" aria-pressed="true">Placa</button><button data-tool="cones" aria-pressed="false">Cones</button><button data-tool="viatura" aria-pressed="false">Viatura</button><button data-tool="apagar" aria-pressed="false">Apagar</button></div><p class="hint" id="tool-hint">Selecione Cones e toque na pista para colocar um por vez.</p></div>
+<div class="actions"><p id="status" class="hint" role="status"></p><div class="row"><button id="desfazer" class="utility">Desfazer</button><button id="limpar" class="utility">Limpar</button><button id="simular" class="primary">Testar trânsito</button></div><div class="runbar" id="runbar" aria-hidden="true"><span></span></div><section id="resultado" class="result" aria-live="polite" hidden><h2 id="pontos"></h2><div class="metrics"><div><strong id="passaram">0</strong>Passaram</div><div><strong id="mudaram">0</strong>Mudaram de faixa</div><div><strong id="pararam">0</strong>Pararam</div></div><ul id="dicas"></ul><div class="row"><button id="ajustar">Ajustar e repetir</button><button id="proxima" class="primary">Próxima fase</button></div></section><div class="row secondary"><button id="anterior">Fase anterior</button><button id="trocar">Trocar jogador</button></div></div>
 </div></div></section>
 <footer>Simulação didática com critérios fictícios. Em ocorrências reais, siga os procedimentos da equipe responsável.</footer></main>
 <script src="fases.js"></script><script>
@@ -29,6 +31,12 @@ const cells=Array.from({length:24},(_,i)=>{
 });
 const ctx=el('mapa').getContext('2d');
 let selected='alerta', pieces={}, cones=[], phaseIndex=0, name='', best={}, running=false, finished=false, frame=0;
+let history=[], traffic=[], pulse=null, run=null, lastFrame=0, nextArrival=0, arrivalIndex=0;
+const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function remember(){
+  history.push({pieces:{...pieces},cones:[...cones]});
+  if(history.length>60)history.shift();
+}
 const read=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key))??fallback;}catch{return fallback;}};
 const save=(key,value)=>{try{localStorage.setItem(key,JSON.stringify(value));}catch{}};
 el('nome').value=read('pista-nome','');
@@ -36,33 +44,37 @@ const phase=()=>phases[phaseIndex];
 const storageKey=()=> 'pista-notas:'+name.toLocaleLowerCase('pt-BR');
 const occupied=i=>i===phase().linha*3+phase().faixa;
 function place(i,event){
-  if(running||finished||occupied(i))return;
+  if(running||finished)return;
   const bounds=el('grid').getBoundingClientRect();
   const row=Math.floor(i/3);
   const across=Math.max(14,Math.min(126,110-(row-phase().linha-1)*44));
+  const y=Math.max(0,Math.min(383.99,(event.clientY-bounds.top)*384/bounds.height));
   const point=event.detail?{
-    x:Math.max(0,Math.min(419.99,(event.clientX-bounds.left)*420/bounds.width)),
-    y:Math.max(0,Math.min(383.99,(event.clientY-bounds.top)*384/bounds.height)),
+    x:Math.max(0,Math.min(419.99,(event.clientX-bounds.left)*420/bounds.width-roadBend(y)*420/405)),
+    y,
   }:{
     x:(i%3)*140+(phase().faixa===1?140-across:across),
     y:row*48+16,
   };
+  if(event.detail)i=Math.floor(point.y/48)*3+Math.floor(point.x/140);
+  if(occupied(i))return;
   const nearest=cones.reduce((best,cone,index)=>{
     const distance=Math.hypot(cone.x-point.x,cone.y-point.y);
     return distance<best.distance?{distance,index}:best;
   },{distance:Infinity,index:-1});
   if(selected==='cones'){
     if(nearest.distance<10||cones.length>=60)return;
-    cones.push(point);
+    remember();cones.push(point);
   }else if(selected==='apagar'){
-    if(nearest.distance<24)cones.splice(nearest.index,1);
-    else delete pieces[i];
+    if(nearest.distance<24){remember();cones.splice(nearest.index,1);}
+    else if(pieces[i]){remember();delete pieces[i];}
+    else return;
   }else if(pieces[i]===selected){
-    delete pieces[i];
+    remember();delete pieces[i];
   }else{
-    pieces[i]=selected;
+    remember();pieces[i]=selected;
   }
-  draw();update();
+  pulse={...point,until:performance.now()+380};draw();update();wake();
 }
 function rounded(g,x,y,w,h,r,fill){
   g.fillStyle=fill;g.beginPath();g.roundRect(x,y,w,h,r);g.fill();
@@ -118,10 +130,10 @@ const terrain=document.createElement('canvas');
 terrain.width=500;terrain.height=420;
 const ground=terrain.getContext('2d');
 const grain=seeded(512);
-ground.fillStyle='#354334';ground.fillRect(0,0,500,420);
+ground.fillStyle='#344f45';ground.fillRect(0,0,500,420);
 ground.fillStyle='#6b604b';ground.fillRect(36,0,429,420);
-ground.fillStyle='#383d41';ground.fillRect(48,0,405,420);
-ground.fillStyle='#434746';ground.fillRect(318,0,135,420);
+ground.fillStyle='#34454e';ground.fillRect(48,0,405,420);
+ground.fillStyle='#475958';ground.fillRect(318,0,135,420);
 for(let i=0;i<13500;i++){
   const x=grain()*500,y=grain()*420;
   ground.fillStyle=x<47||x>452?(i%3?'#af9f6942':'#18281970'):(i%2?'#ffffff15':'#080b102d');
@@ -146,17 +158,39 @@ for(let y=3;y<420;y+=28){
 const shade=ground.createLinearGradient(0,0,500,0);
 shade.addColorStop(0,'#121c1699');shade.addColorStop(.13,'#20190f00');shade.addColorStop(.84,'#0000');shade.addColorStop(1,'#121c1699');
 ground.fillStyle=shade;ground.fillRect(0,0,500,420);
-const roadX=x=>48+x*(405/420);
 const roadY=y=>y*(420/384);
+const roadBend=y=>24*Math.sin((y-44)*Math.PI/230);
+const roadX=(x,y)=>48+x*(405/420)+roadBend(y);
+const curvedTerrain=document.createElement('canvas');
+curvedTerrain.width=500;curvedTerrain.height=420;
+const curved=curvedTerrain.getContext('2d');
+curved.fillStyle='#30473c';curved.fillRect(0,0,500,420);
+for(let y=0;y<420;y++){
+  curved.drawImage(terrain,0,y,500,1,Math.round(roadBend(y*384/420)),y,500,1);
+}
+cells.forEach((button,index)=>{
+  const shift=roadBend(Math.floor(index/3)*48+24);
+  button.style.transform='translateX('+(shift*100/135)+'%)';
+});
 function scene(g,a,placed,cars=[],showLabel=true,placedCones=[]){
-  g.drawImage(terrain,0,0);
-  for(const car of cars)vehicle(g,roadX(car.x),roadY(car.y),car.color,false,0,.88);
-  const x=roadX(a.faixa*140+70),y=roadY(a.linha*48+22);
-  g.fillStyle='#d87a3532';g.fillRect(roadX(a.faixa*140),Math.floor(y/52.5)*52.5,135,52.5);
-  for(const [id,item] of Object.entries(placed)){
-    equipment(g,item,roadX((id%3)*140+70),roadY(Math.floor(id/3)*48+24));
+  g.drawImage(curvedTerrain,0,0);
+  for(const car of cars){
+    const heading=Math.atan2(roadBend(car.y-8)-roadBend(car.y+8),roadY(16));
+    vehicle(g,roadX(car.x,car.y),roadY(car.y),car.color,false,(car.angle??0)+heading,.88);
+    if(car.braking){
+      g.fillStyle='#fa6f4ec9';
+      for(const offset of [-6,5])g.fillRect(roadX(car.x,car.y)+offset-2,roadY(car.y)+12,4,4);
+    }
   }
-  for(const point of placedCones)equipment(g,'cones',roadX(point.x),roadY(point.y));
+  const incidentY=a.linha*48+22;
+  const x=roadX(a.faixa*140+70,incidentY),y=roadY(incidentY);
+  const top=a.linha*48,bottom=top+48,left=a.faixa*140,right=left+140;
+  polygon(g,[[roadX(left,top),roadY(top)],[roadX(right,top),roadY(top)],[roadX(right,bottom),roadY(bottom)],[roadX(left,bottom),roadY(bottom)]],'#d87a3532');
+  for(const [id,item] of Object.entries(placed)){
+    const itemY=Math.floor(id/3)*48+24;
+    equipment(g,item,roadX((id%3)*140+70,itemY),roadY(itemY));
+  }
+  for(const point of placedCones)equipment(g,'cones',roadX(point.x,point.y),roadY(point.y));
   vehicle(g,x-16,y,'#ad5340',false,1.08,.8);
   vehicle(g,x+15,y+1,'#7b8b9a',false,-.64,.78);
   for(const [dx,dy] of [[5,17],[-4,-15],[32,7],[-27,14]])rounded(g,x+dx,y+dy,3,2,1,'#d2bb94');
@@ -166,13 +200,19 @@ function scene(g,a,placed,cars=[],showLabel=true,placedCones=[]){
   }
 }
 ctx.scale(2,2);
-function draw(cars=[]){scene(ctx,phase(),pieces,cars,true,cones);}
+function draw(cars=traffic,now=performance.now()){
+  scene(ctx,phase(),pieces,cars,true,cones);
+  if(!pulse||now>=pulse.until||reducedMotion)return;
+  const amount=(pulse.until-now)/380;
+  ctx.strokeStyle='rgba(255,194,102,'+amount+')';ctx.lineWidth=2;
+  ctx.beginPath();ctx.arc(roadX(pulse.x,pulse.y),roadY(pulse.y),9+(1-amount)*16,0,Math.PI*2);ctx.stroke();
+}
 const hero=el('capa').getContext('2d');
 hero.save();
 hero.translate(42,-5);hero.rotate(.13);hero.scale(1.23,1.23);
 hero.drawImage(terrain,0,0);
 scene(hero,{faixa:1,linha:2},{8:'viatura',20:'alerta'},[{x:65,y:42,color:'#e4dac5'},{x:76,y:250,color:'#7d9bad'},{x:72,y:366,color:'#ee9d58'}],false,[{x:255,y:278},{x:225,y:249},{x:195,y:220},{x:165,y:191},{x:148,y:163}]);
-beacon(hero,roadX(350),roadY(120));hero.restore();
+beacon(hero,roadX(350,120),roadY(120));hero.restore();
 document.querySelectorAll('[data-tool]').forEach(button=>{
   const icon=document.createElement('canvas');icon.width=64;icon.height=64;
   icon.setAttribute('aria-hidden','true');button.prepend(icon);
@@ -194,6 +234,8 @@ function update(){
     b.setAttribute('aria-label',cols[i%3]+', trecho '+(Math.floor(i/3)+1)+(occupied(i)?', acidente':(item?', '+labels[item]:'')+(count?', '+count+(count===1?' cone':' cones'):'')));
   });
   el('status').textContent=running?'Trânsito em movimento…':(Object.keys(pieces).length+cones.length)+' equipamentos no mapa · recorde '+(best[a.id]??0)+'/100';
+  el('map-state').textContent=running?'TESTE EM ANDAMENTO':finished?'TESTE CONCLUÍDO':'RODOVIA EM OPERAÇÃO';
+  el('desfazer').disabled=running||finished||!history.length;
   for(const id of ['simular','limpar'])el(id).disabled=running||finished;
   el('anterior').disabled=running||phaseIndex===0;
   el('trocar').disabled=running;
@@ -201,8 +243,12 @@ function update(){
 }
 function openPhase(index){
   cancelAnimationFrame(frame);
-  phaseIndex=index; pieces={};cones=[];running=false;finished=false;
-  el('resultado').hidden=true;draw();update();
+  frame=0;phaseIndex=index;pieces={};cones=[];history=[];running=false;finished=false;
+  pulse=null;run=null;lastFrame=0;nextArrival=0;arrivalIndex=0;
+  const freeLane=1-phase().faixa;
+  traffic=[newCar(freeLane,110),newCar(freeLane,274)];
+  el('runbar').classList.remove('on');
+  el('resultado').hidden=true;draw();update();wake();
 }
 function findTaper(a){
   const progress=point=>a.faixa===1?280-point.x:point.x;
@@ -238,8 +284,12 @@ function evaluate(){
   const score=Math.max(0,35*Number(alert)+45*Number(Boolean(taper))+20*Number(support)-20*Number(obstruction));
   return {alert,taper,support,obstruction,score};
 }
-function finish(r){
-  running=false;finished=true;
+function finish(r,metrics){
+  running=false;finished=true;run=null;
+  el('runbar').classList.remove('on');
+  el('passaram').textContent=metrics.passed;
+  el('mudaram').textContent=metrics.merged;
+  el('pararam').textContent=metrics.stopped;
   if(!preview){best[phase().id]=Math.max(best[phase().id]??0,r.score);save(storageKey(),best);}
   el('pontos').textContent=r.score+' / 100 pontos';
   const feedback=[
@@ -255,23 +305,85 @@ function finish(r){
   el('resultado').hidden=false;update();
   el('resultado').scrollIntoView({block:'nearest'});
 }
-el('simular').onclick=()=>{
-  const r=evaluate(), duration=4400;running=true;update();
-  const a=phase(), start=performance.now(), obstacle=a.linha*48+22;
-  function animate(now){
-    const time=now-start;
-    draw(colors.map((color,i)=>{
-      const original=i%2===0?a.faixa:1-a.faixa;
-      let y=410-(time-i*470)*.16;
-      const startMerge=r.taper?r.taper.first.y+15:obstacle+85;
-      const endMerge=r.taper?r.taper.last.y:obstacle+25;
-      const change=original===a.faixa?Math.max(0,Math.min(1,(startMerge-y)/(startMerge-endMerge))):0;
-      if(original===a.faixa&&!r.taper&&!r.alert)y=Math.max(y,obstacle+37+i*8);
-      return {color,y,x:70+140*(original+(1-2*original)*change*(r.taper||r.alert?1:0))};
-    }));
-    if(time<duration)frame=requestAnimationFrame(animate);else finish(r);
+function newCar(lane,y=414){
+  const index=arrivalIndex++;
+  return {lane,x:70+140*lane,y,color:colors[index%colors.length],speed:75+index%3*9,velocity:78,angle:0,braking:false,observed:false,merged:false,passed:false,stopped:false};
+}
+function wake(){
+  if(!frame&&(!reducedMotion||running)&&!el('jogo').hidden)frame=requestAnimationFrame(trafficFrame);
+}
+function trafficFrame(now){
+  frame=0;
+  if(lastFrame&&now-lastFrame<26){wake();return;}
+  const elapsed=lastFrame?Math.min((now-lastFrame)/1000,run?1:.15):0;
+  lastFrame=now;
+  if(run){
+    const remaining=4.7-run.elapsed;
+    const simulationTime=Math.min(remaining,elapsed);
+    for(let time=0;time<simulationTime;time+=.025){
+      advanceTraffic(run.start+(run.elapsed+time)*1000,Math.min(.025,simulationTime-time));
+    }
+    run.elapsed+=simulationTime;
+    const progress=Math.min(1,run.elapsed/4.7);
+    el('runbar').firstElementChild.style.transform='scaleX('+progress+')';
+    draw(traffic,now);
+    if(progress>=1)finish(run.result,run.metrics);
+  }else{
+    advanceTraffic(now,elapsed);draw(traffic,now);
   }
-  frame=requestAnimationFrame(animate);
+  wake();
+}
+function advanceTraffic(now,dt){
+  const a=phase(),openLane=1-a.faixa,obstacle=a.linha*48+22;
+  if(now>=nextArrival){
+    const lane=run&&arrivalIndex%2===0?a.faixa:openLane;
+    const arriving=newCar(lane);arriving.observed=Boolean(run);traffic.push(arriving);
+    nextArrival=now+(run?640:1450);
+  }
+  traffic.sort((first,second)=>first.y-second.y);
+  for(const [index,car] of traffic.entries()){
+    const test=run?.result;
+    const canMerge=car.lane===a.faixa&&test&&(test.taper||test.alert)&&!test.obstruction;
+    const start=test?.taper?test.taper.first.y+18:obstacle+120;
+    const end=test?.taper?test.taper.last.y:obstacle+34;
+    const pace=canMerge?Math.max(0,Math.min(1,(start-car.y)/(start-end))):0;
+    const eased=pace*pace*(3-2*pace);
+    const targetX=70+140*(car.lane+(openLane-car.lane)*eased);
+    const offset=(targetX-car.x)*(1-Math.exp(-13*dt));
+    car.x+=offset;
+    const targetAngle=Math.atan2(offset,Math.max(1,car.velocity*dt))*.55;
+    car.angle+=(targetAngle-car.angle)*(1-Math.exp(-10*dt));
+    const preceding=traffic.slice(0,index).reverse().find(other=>Math.abs(other.x-car.x)<45);
+    const minimum=Math.max(preceding?preceding.y+40:-100,car.lane===a.faixa&&!canMerge?obstacle+42:-100);
+    const cruise=run?144:car.speed;
+    const room=Math.max(0,car.y-minimum);
+    const targetSpeed=Math.min(cruise,Math.sqrt(2*230*room));
+    const previousSpeed=car.velocity;
+    car.velocity+=(targetSpeed-car.velocity)*(1-Math.exp(-(targetSpeed<car.velocity?8:3)*dt));
+    const movement=Math.min(room,car.velocity*dt);
+    car.braking=targetSpeed<previousSpeed-15||targetSpeed<8;
+    car.y-=movement;
+    if(!run||!car.observed)continue;
+    if(!car.merged&&car.lane!==openLane&&Math.abs(car.x-(70+140*openLane))<12){car.merged=true;run.metrics.merged++;}
+    if(!car.passed&&car.y<obstacle-24){car.passed=true;run.metrics.passed++;}
+    if(!car.stopped&&car.velocity<10&&car.lane===a.faixa&&car.y<obstacle+130){
+      car.stopped=true;run.metrics.stopped++;
+    }
+  }
+  traffic=traffic.filter(car=>car.y>-28);
+}
+el('simular').onclick=()=>{
+  const result=evaluate();
+  running=true;
+  const start=performance.now();
+  lastFrame=start;
+  run={start,elapsed:0,result,metrics:{passed:0,merged:0,stopped:0}};
+  // O teste começa com uma aproximação em cada faixa.
+  traffic=[newCar(phase().faixa,388),newCar(1-phase().faixa,320)];
+  traffic.forEach(car=>car.observed=true);
+  nextArrival=start+550;
+  el('runbar').firstElementChild.style.transform='scaleX(0)';
+  el('runbar').classList.add('on');update();wake();
 };
 el('login').onsubmit=e=>{
   e.preventDefault();name=el('nome').value.trim();
@@ -283,12 +395,22 @@ el('login').onsubmit=e=>{
 el('tools').onclick=e=>{
   const b=e.target.closest('[data-tool]');if(!b)return;
   selected=b.dataset.tool;
+  el('tool-hint').textContent={
+    alerta:'Toque no acostamento para colocar a placa.',
+    cones:'Toque na pista para colocar um cone por vez.',
+    viatura:'Toque no acostamento para posicionar a viatura.',
+    apagar:'Toque perto do equipamento para retirá-lo.',
+  }[selected];
   document.querySelectorAll('[data-tool]').forEach(tool=>tool.setAttribute('aria-pressed',tool===b));
+};
+el('desfazer').onclick=()=>{
+  const previous=history.pop();if(!previous)return;
+  pieces=previous.pieces;cones=previous.cones;pulse=null;draw();update();
 };
 el('limpar').onclick=()=>openPhase(phaseIndex);
 el('ajustar').onclick=()=>{finished=false;el('resultado').hidden=true;draw();update();el('simular').focus();};
 el('proxima').onclick=()=>{openPhase((phaseIndex+1)%phases.length);window.scrollTo(0,0);};
 el('anterior').onclick=()=>openPhase(phaseIndex-1);
-el('trocar').onclick=()=>{el('entrada').hidden=false;el('jogo').hidden=true;el('nome').value='';el('nome').focus();};
+el('trocar').onclick=()=>{cancelAnimationFrame(frame);frame=0;el('entrada').hidden=false;el('jogo').hidden=true;el('nome').value='';el('nome').focus();};
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script></html>
