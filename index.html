@@ -4,9 +4,18 @@
 :root{color-scheme:dark;font-family:Inter,system-ui,sans-serif;background:#101214;color:#f5f2ec;--orange:#ffad50;--muted:#b4b7ba;--line:#34383b}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% 0,#30241b 0,transparent 43%),#101214;min-height:100dvh}main{max-width:1120px;margin:auto;padding:20px clamp(16px,4vw,48px) 28px}header{display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:20px;font-size:.95rem;font-weight:850;letter-spacing:.13em}header span{display:grid;place-items:center;width:42px;height:42px;background:var(--orange);color:#23150b;border-radius:10px;font-size:1.3rem}h1,h2,p{margin:0 0 10px}h1{font-size:clamp(1.7rem,4vw,2.55rem);line-height:1.03;letter-spacing:-.055em}p,small{color:var(--muted);line-height:1.5}label{display:block;margin:18px 0 7px;font-weight:650}input,button{font:inherit;border:1px solid #484b4e;border-radius:9px;padding:11px 13px;min-height:44px}input{width:100%;background:#141719;margin-bottom:10px}button{cursor:pointer;color:inherit;background:#26292b;font-weight:650}button:hover:not(:disabled){border-color:#ec9e52}button:disabled{opacity:.43;cursor:default}button[aria-pressed=true],.primary{background:var(--orange);color:#26170d;border-color:var(--orange);font-weight:800}.row{display:flex;gap:8px;margin-top:10px}.row button{flex:1;min-width:0}.tools{display:grid;grid-template-columns:repeat(4,1fr)}.tools button{padding:6px 3px;font-size:.83rem;display:grid;justify-items:center;gap:2px;min-height:64px}.tools canvas{width:32px;height:32px;pointer-events:none}.board{position:relative;overflow:hidden;border-radius:12px;border:1px solid #57554b;background:#293125;box-shadow:0 18px 35px #0005}.board canvas{display:block;width:100%;height:auto}.grid{position:absolute;inset:0 9.52%;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(8,1fr)}.grid button{touch-action:manipulation;min-height:0;border:1px solid #ffffff1c;border-radius:0;background:transparent;padding:0}.grid button:hover:not(:disabled){background:#ffb45824;border:1px solid #ffb45888}.grid button:focus-visible{outline:2px solid var(--orange);outline-offset:-3px}.grid button:disabled{opacity:1;border-color:#ffffff0b}.hint{font-size:.88rem;margin:10px 0}.tag{font-size:.79rem;color:var(--orange);font-weight:800;letter-spacing:.10em;text-transform:uppercase;margin-bottom:10px}.result{margin-top:14px;padding:15px;background:#141618;border:1px solid #51402d;border-radius:10px}.result ul{margin:8px 0 12px;padding-left:20px;color:#dadddf}footer{margin-top:18px;color:#a5a7a8;font-size:.79rem;line-height:1.5}.card{background:#1d2022;border:1px solid var(--line);border-radius:16px;padding:clamp(14px,3vw,26px)}.layout{display:grid;gap:16px}.controls{min-width:0}.map-caption{display:flex;justify-content:space-between;gap:6px;color:#d0c6b6;font-size:.72rem;font-weight:750;letter-spacing:.055em;margin:0 0 7px}.secondary button{background:transparent;font-size:.85rem}.hero{display:grid;gap:20px}.hero-copy{align-self:center}.hero h1{font-size:clamp(2.8rem,8vw,5.7rem);max-width:8ch}.hero .primary{width:100%}.hero-art{position:relative;overflow:hidden;border-radius:12px;border:1px solid #5a4a39;background:#33352c;aspect-ratio:1.48}.hero-art canvas{width:100%;height:100%;display:block}.hero-art figcaption{position:absolute;bottom:10px;left:11px;font-size:.72rem;font-weight:850;background:#171a19dc;border:1px solid #978571;padding:5px 8px;border-radius:5px}figure{margin:0}[hidden]{display:none!important}@media(min-width:760px){.hero{grid-template-columns:.8fr 1.2fr;gap:32px}.hero-art{aspect-ratio:1.15}.layout{grid-template-columns:minmax(0,1.35fr) minmax(300px,1fr);gap:26px}.controls{padding:4px 0}.board{max-height:none}}@media(max-width:759px){.hero-art{order:-1}.controls{display:contents}.layout{gap:10px}.brief{grid-row:1}.tools-wrap{grid-row:2}.map-wrap{grid-row:3}.actions{grid-row:4}header{padding-bottom:12px;margin-bottom:12px}.hero h1{max-width:none}.card{padding:13px}}
 
 :root{background:#0b141b;color:#edf5f7;--orange:#ffc266;--muted:#aabdc6;--line:#293d49;--cyan:#8fe0d3}body{background:radial-gradient(ellipse at 85% -15%,#1a3a45 0,transparent 54%),#0b141b}header{border-color:#314650;letter-spacing:.12em}header span{color:#092023;background:var(--cyan);position:relative;overflow:hidden;font-size:0}header span:before,header span:after{content:'';position:absolute;top:10px;width:8px;height:24px;border-radius:2px;background:#17373c;transform:skewX(-20deg)}header span:before{left:12px}header span:after{left:22px}header .mast-name{display:grid;gap:2px}header small{font-size:.63rem;letter-spacing:.085em;color:#94b2be;font-weight:750}h1{letter-spacing:-.045em}.card{background:#13232d;border-color:#29424d;box-shadow:0 18px 54px #03080c43}.hero-art{border-color:#4c665d;box-shadow:0 18px 44px #07101870}.hero h1{max-width:9ch}.tag{color:var(--cyan);letter-spacing:.115em}input,button{border-color:#3a535f}input{background:#0c1922}button{background:#1a303b}.tools button[aria-pressed=true]{box-shadow:inset 0 -3px #a15b24}.primary{box-shadow:0 3px 0 #99602b}.board{border-color:#59736a;box-shadow:none}.map-wrap{min-width:0}.map-caption{color:#cddce1;font-size:.73rem;letter-spacing:.035em;align-items:center}.map-caption strong{display:flex;align-items:center;gap:6px}.map-caption strong:before{content:'';width:6px;height:6px;border-radius:50%;background:var(--cyan);box-shadow:0 0 8px #8fe0d399}.grid button{border-color:#ffffff12}.grid button:active:not(:disabled){background:#ffc26627}.brief p{margin-bottom:0}.tools-wrap .hint{margin:7px 0 0}.actions .hint{margin:3px 0;color:#b9cbd3}.actions .row{margin-top:8px}.actions .utility{flex:0 0 auto;font-size:.82rem}.result{background:#0d1e27;border-color:#3b635f}.result h2{font-size:clamp(1.5rem,5vw,2.2rem);margin-bottom:8px}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0 10px}.metrics div{background:#1b323b;border:1px solid #385863;border-radius:8px;padding:8px 6px;text-align:center;font-size:.72rem;color:#c4d5dc}.metrics strong{display:block;font-size:1.25rem;color:var(--cyan);line-height:1.1;margin-bottom:3px}.runbar{height:4px;background:#2b4550;border-radius:4px;overflow:hidden;margin:6px 0;display:none}.runbar.on{display:block}.runbar span{display:block;height:100%;width:100%;transform:scaleX(0);transform-origin:left;background:var(--cyan)}@media(max-width:759px){main{padding:13px 12px 18px}header{padding-bottom:9px;margin-bottom:10px}header span{width:36px;height:36px}header span:before,header span:after{top:8px;height:20px}header span:before{left:10px}header span:after{left:19px}.layout{gap:8px}.tag{margin-bottom:5px}.brief h1{margin-bottom:5px}.brief p{font-size:.88rem}.tools{margin-top:2px}.tools button{min-height:53px;padding:4px 2px}.tools canvas{height:26px;width:26px}.tools-wrap .hint{font-size:.76rem}.map-caption{margin-bottom:5px}.board{border-radius:9px}.hero h1{max-width:none}.actions .row button{font-size:.84rem}}
+
+#missao{max-width:590px;margin:auto;padding:13px;background:#10212b}.drive-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}.drive-top h1{font-size:clamp(1.3rem,5vw,1.8rem);margin:0}.drive-top button{padding:4px 11px;min-height:42px}.drive-stage{position:relative;overflow:hidden;border:1px solid #4d686b;border-radius:13px;background:#314f42}.drive-stage canvas{display:block;width:100%;height:auto;max-height:56dvh;object-fit:fill}.drive-hud{position:absolute;z-index:1;inset:8px 8px auto;display:flex;justify-content:space-between;gap:8px;pointer-events:none}.drive-hud div{background:#091923e8;border:1px solid #72919270;border-radius:9px;padding:6px 10px;font-size:.73rem;color:#bcd5d9}.drive-hud strong{color:#f4fffc;font-size:1.04rem;display:block;line-height:1.1}.drive-progress{height:4px;background:#28424e;margin:7px 0;border-radius:4px;overflow:hidden}.drive-progress span{width:100%;height:100%;display:block;transform:scaleX(0);transform-origin:left;background:#8fe0d3}.drive-message{font-size:.86rem;margin:5px 0 8px;min-height:2.3em}.drive-controls{display:grid;grid-template-columns:1fr 1fr;gap:12px}.drive-keys{display:grid;grid-template-columns:1fr 1fr;gap:6px}.drive-keys button{touch-action:none;user-select:none;-webkit-user-select:none;min-height:54px;padding:5px;line-height:1.05}.drive-keys strong{display:block;font-size:1.16rem;margin-bottom:4px}.drive-keys small{font-size:.67rem;white-space:nowrap;color:inherit}.drive-keys [data-drive=gas]{background:#8fe0d3;color:#142d31;border-color:#8fe0d3}.drive-keys .pressed{background:#ffc266;color:#281c13;border-color:#ffc266}.drive-enter{width:100%;margin-top:8px}.drive-enter:disabled{display:none}.control-help{margin-top:6px;font-size:.75rem}.control-help kbd{font:inherit;color:#dce7ec}@media(pointer:coarse){.control-help{display:none}}
 </style>
 <main><header><span aria-hidden="true"></span><div class="mast-name">PISTA SEGURA<small>SIMULADOR DE SINALIZAÇÃO</small></div></header>
 <section id="entrada" class="card hero"><div class="hero-copy"><div class="tag">Treinamento rodoviário</div><h1>Sinalize a rodovia</h1><p>Organize a sinalização de uma ocorrência e veja como o tráfego reage.</p><form id="login"><label for="nome">Nome do jogador</label><input id="nome" required maxlength="40" autocomplete="given-name" placeholder="Digite seu nome"><button class="primary">Começar treino</button></form></div><figure class="hero-art"><canvas id="capa" width="600" height="466" aria-hidden="true"></canvas><figcaption>Vista aérea da operação</figcaption></figure></section>
+<section id="missao" class="card" hidden>
+<div class="drive-top"><h1 id="route-title"></h1><button id="sair-missao" type="button">Sair</button></div>
+<div class="drive-stage"><div class="drive-hud"><div><strong id="route-distance"></strong>Até a ocorrência</div><div><strong id="route-speed"></strong>Velocidade</div></div><canvas id="route-map" width="760" height="1000" aria-hidden="true"></canvas></div>
+<div class="drive-progress" aria-hidden="true"><span id="route-progress"></span></div><p class="drive-message" id="route-message" role="status"></p>
+<div class="drive-controls"><div class="drive-keys"><button data-drive="left" aria-label="Virar à esquerda"><strong>◀</strong><small>Esquerda</small></button><button data-drive="right" aria-label="Virar à direita"><strong>▶</strong><small>Direita</small></button></div><div class="drive-keys"><button data-drive="brake" aria-label="Frear e dar ré"><strong>▼</strong><small>Freio / ré</small></button><button data-drive="gas" aria-label="Acelerar"><strong>▲</strong><small>Acelerar</small></button></div></div>
+<button type="button" class="primary drive-enter" id="descer" disabled>Descer da viatura</button><p class="control-help"><kbd>W A S D</kbd> ou setas para dirigir.</p>
+</section>
 <section id="jogo" class="card" hidden><div class="layout">
 <div class="map-wrap"><div class="map-caption"><strong id="map-state">RODOVIA EM OPERAÇÃO</strong><span>↑ SENTIDO DO TRÁFEGO</span></div><div class="board"><canvas id="mapa" width="1000" height="840" aria-hidden="true"></canvas><div id="grid" class="grid" aria-label="Posições de sinalização"></div></div></div>
 <div class="controls"><div class="brief"><div class="tag" id="fase"></div><h1 id="titulo"></h1><p id="cenario"></p></div>
@@ -31,6 +40,7 @@ const cells=Array.from({length:24},(_,i)=>{
 });
 const ctx=el('mapa').getContext('2d');
 let selected='alerta', pieces={}, cones=[], phaseIndex=0, name='', best={}, running=false, finished=false, frame=0;
+let worker=null, workerTarget=null;
 let history=[], traffic=[], pulse=null, run=null, lastFrame=0, nextArrival=0, arrivalIndex=0;
 const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 function remember(){
@@ -74,6 +84,7 @@ function place(i,event){
   }else{
     remember();pieces[i]=selected;
   }
+  workerTarget=point;
   pulse={...point,until:performance.now()+380};draw();update();wake();
 }
 function rounded(g,x,y,w,h,r,fill){
@@ -202,6 +213,12 @@ function scene(g,a,placed,cars=[],showLabel=true,placedCones=[]){
 ctx.scale(2,2);
 function draw(cars=traffic,now=performance.now()){
   scene(ctx,phase(),pieces,cars,true,cones);
+  if(worker){
+    const x=roadX(worker.x,worker.y),y=roadY(worker.y);
+    rounded(ctx,x-6,y-7,12,14,4,'#101e26');
+    rounded(ctx,x-5,y-4,10,8,3,'#f6b943');
+    rounded(ctx,x-2,y-7,4,5,2,'#fff2c0');
+  }
   if(!pulse||now>=pulse.until||reducedMotion)return;
   const amount=(pulse.until-now)/380;
   ctx.strokeStyle='rgba(255,194,102,'+amount+')';ctx.lineWidth=2;
@@ -243,7 +260,10 @@ function update(){
 }
 function openPhase(index){
   cancelAnimationFrame(frame);
-  frame=0;phaseIndex=index;pieces={};cones=[];history=[];running=false;finished=false;
+  frame=0;phaseIndex=index;
+  const parkingRow=phase().linha;
+  pieces={[parkingRow*3+2]:'viatura'};cones=[];history=[];running=false;finished=false;
+  worker={x:373,y:parkingRow*48+26};workerTarget=null;
   pulse=null;run=null;lastFrame=0;nextArrival=0;arrivalIndex=0;
   const freeLane=1-phase().faixa;
   traffic=[newCar(freeLane,110),newCar(freeLane,274)];
@@ -317,6 +337,13 @@ function trafficFrame(now){
   if(lastFrame&&now-lastFrame<26){wake();return;}
   const elapsed=lastFrame?Math.min((now-lastFrame)/1000,run?1:.15):0;
   lastFrame=now;
+  if(workerTarget){
+    const dx=workerTarget.x-worker.x,dy=workerTarget.y-worker.y;
+    const distance=Math.hypot(dx,dy);
+    const movement=distance?Math.min(1,elapsed*250/distance):1;
+    worker.x+=dx*movement;worker.y+=dy*movement;
+    if(movement===1)workerTarget=null;
+  }
   if(run){
     const remaining=4.7-run.elapsed;
     const simulationTime=Math.min(remaining,elapsed);
@@ -390,7 +417,8 @@ el('login').onsubmit=e=>{
   if(!name){el('nome').focus();return;}
   if(!preview)save('pista-nome',name);
   best=preview?{}:read(storageKey(),{});
-  el('entrada').hidden=true;el('jogo').hidden=false;openPhase(0);
+  el('entrada').hidden=true;
+  if(preview){el('jogo').hidden=false;openPhase(0);}else startMission(0);
 };
 el('tools').onclick=e=>{
   const b=e.target.closest('[data-tool]');if(!b)return;
@@ -409,8 +437,199 @@ el('desfazer').onclick=()=>{
 };
 el('limpar').onclick=()=>openPhase(phaseIndex);
 el('ajustar').onclick=()=>{finished=false;el('resultado').hidden=true;draw();update();el('simular').focus();};
-el('proxima').onclick=()=>{openPhase((phaseIndex+1)%phases.length);window.scrollTo(0,0);};
-el('anterior').onclick=()=>openPhase(phaseIndex-1);
+el('proxima').onclick=()=>startMission((phaseIndex+1)%phases.length);
+el('anterior').onclick=()=>startMission(phaseIndex-1);
 el('trocar').onclick=()=>{cancelAnimationFrame(frame);frame=0;el('entrada').hidden=false;el('jogo').hidden=true;el('nome').value='';el('nome').focus();};
+const missionProfiles=[
+  {name:'Trecho de serra',length:960,bend:54,sky:'#456554'},
+  {name:'Acesso à rodovia',length:1320,bend:38,sky:'#546749'},
+  {name:'Trecho com neblina',length:1680,bend:65,sky:'#475d61'},
+];
+const driveMap=el('route-map').getContext('2d');
+driveMap.scale(2,2);
+const driveButtons=[...document.querySelectorAll('[data-drive]')];
+const driveKeys={ArrowLeft:'left',ArrowRight:'right',ArrowUp:'gas',ArrowDown:'brake',a:'left',d:'right',w:'gas',s:'brake'};
+const driveInputs=new Map();
+const routeView={width:380,height:500,anchor:378,scale:4.8};
+let mission=null,driveFrame=0;
+function startMission(index){
+  cancelAnimationFrame(frame);frame=0;
+  stopDrive();
+  phaseIndex=index;
+  const preset=missionProfiles[index%missionProfiles.length];
+  const profile={...preset,length:preset.length+Math.floor(index/missionProfiles.length)*180};
+  mission={profile,index,distance:0,offset:-64,speed:0,steer:0,last:0,parked:false,clock:0};
+  el('route-title').textContent='Fase '+(index+1)+' · '+profile.name;
+  el('route-message').textContent='Segure Acelerar e siga pela rodovia.';
+  el('jogo').hidden=true;el('missao').hidden=false;
+  updateDrive();renderDrive();window.scrollTo(0,0);
+  driveFrame=requestAnimationFrame(stepDrive);
+}
+function stopDrive(){
+  cancelAnimationFrame(driveFrame);driveFrame=0;
+  clearDriveInputs();
+}
+function clearDriveInputs(){
+  driveInputs.clear();
+  driveButtons.forEach(button=>button.classList.remove('pressed'));
+}
+function driveCenter(meter){
+  const {bend}=mission.profile;
+  return 190+bend*Math.sin(meter/62)+18*Math.sin(meter/23);
+}
+function roadView(meter,lateral=0){
+  const near=meter-mission.distance;
+  return [driveCenter(meter)-driveCenter(mission.distance)+190+lateral,routeView.anchor-near*routeView.scale];
+}
+function drawRibbon(from,to,left,right,fill){
+  const g=driveMap;
+  g.fillStyle=fill;g.beginPath();
+  for(let meter=from;meter<=to;meter+=2){
+    const [x,y]=roadView(meter,left);
+    if(meter===from)g.moveTo(x,y);else g.lineTo(x,y);
+  }
+  for(let meter=to;meter>=from;meter-=2)g.lineTo(...roadView(meter,right));
+  g.closePath();g.fill();
+}
+function driveLabel(text,meter,lateral,fill){
+  const [x,y]=roadView(meter,lateral);
+  const g=driveMap;
+  g.font='800 12px system-ui';g.textAlign='center';
+  const width=g.measureText(text).width+16;
+  rounded(g,x-width/2,y-13,width,20,5,'#0a1e26ec');
+  g.fillStyle=fill;g.fillText(text,x,y+1);
+}
+function renderDrive(){
+  const g=driveMap,{distance,profile,offset,clock}=mission;
+  const finish=profile.length;
+  const begin=Math.floor((distance-32)/2)*2,end=begin+124;
+  g.fillStyle=profile.sky;g.fillRect(0,0,380,500);
+  for(let meter=Math.floor(begin/6)*6;meter<end;meter+=6){
+    const random=seeded((meter+4000)*191);
+    for(const side of [-1,1]){
+      const [x,y]=roadView(meter,side*(128+random()*86));
+      const radius=7+random()*14;
+      g.beginPath();g.arc(x+5,y+5,radius,0,Math.PI*2);g.fillStyle='#122c2a70';g.fill();
+      g.beginPath();g.arc(x,y,radius,0,Math.PI*2);g.fillStyle=side>0?'#2d503d':'#345641';g.fill();
+      g.beginPath();g.arc(x-3,y-4,radius*.63,0,Math.PI*2);g.fillStyle='#73936965';g.fill();
+    }
+  }
+  drawRibbon(begin,end,-117,120,'#7a7c64');
+  drawRibbon(begin,end,-110,112,'#303d44');
+  drawRibbon(begin,end,59,111,'#475456');
+  drawRibbon(begin,end,-105,-102,'#eac881');
+  drawRibbon(begin,end,57,60,'#e1e5df');
+  drawRibbon(begin,end,106,109,'#e1e5df');
+  for(let meter=Math.floor(begin/12)*12;meter<end;meter+=12){
+    drawRibbon(meter,meter+6,-25,-22,'#e8e8da');
+    const [x,y]=roadView(meter,-114);
+    rounded(g,x-4,y-2,8,4,1,'#e9d4b0');
+  }
+  for(let index=0;index<5;index++){
+    const span=122,position=distance-30+(((index*33+clock*(index%2?24:18)-distance)%span+span)%span);
+    if(position>=finish-10)continue;
+    const lateral=index%2?18:-64;
+    const [x,y]=roadView(position,lateral);
+    const yaw=Math.atan2(driveCenter(position+2)-driveCenter(position-2),4*routeView.scale);
+    vehicle(g,x,y,colors[index%colors.length],false,yaw,.83);
+  }
+  if(finish-distance<88){
+    drawRibbon(finish-7,finish+7,65,104,'#356759');
+    drawRibbon(finish-7,finish+7,65,67,'#a6ffe2');
+    drawRibbon(finish-7,finish+7,102,104,'#a6ffe2');
+    for(const edge of [finish-7,finish+7])drawRibbon(edge,edge+2,65,104,'#a6ffe2');
+    driveLabel('ESTACIONE AQUI',finish+10,82,'#a6ffe2');
+    const [crashX,crashY]=roadView(finish+15,phase().faixa===1?16:-64);
+    vehicle(g,crashX-9,crashY,'#c66b58',false,.9,.68);
+    vehicle(g,crashX+12,crashY,'#97a9bb',false,-.6,.68);
+    driveLabel('OCORRÊNCIA',finish+22,phase().faixa===1?16:-64,'#ffbe79');
+  }
+  if(mission.index%3===2){
+    const mist=g.createLinearGradient(0,0,0,500);
+    mist.addColorStop(0,'#c3d7dc70');mist.addColorStop(.75,'#c3d7dc05');
+    g.fillStyle=mist;g.fillRect(0,0,380,500);
+  }
+  const heading=Math.atan2(driveCenter(distance+2)-driveCenter(distance-2),4*routeView.scale);
+  const [x,y]=roadView(distance,offset);
+  vehicle(g,x,y,'#f5f1d8',true,heading+mission.steer*.33,1.12);
+  if(Math.floor(clock*3)%2===0)beacon(g,x,y);
+}
+function updateDrive(){
+  const {distance,profile,speed,offset}=mission;
+  const remaining=profile.length-distance;
+  const inBay=Math.abs(remaining)<=7&&offset>=68&&offset<=100;
+  mission.parked=inBay&&Math.abs(speed)<.65;
+  el('route-distance').textContent=remaining>1000?(remaining/1000).toFixed(1).replace('.',',')+' km':Math.max(0,Math.ceil(remaining))+' m';
+  el('route-speed').textContent=Math.round(Math.abs(speed)*3.6)+' km/h';
+  el('route-progress').style.transform='scaleX('+Math.max(0,Math.min(1,distance/profile.length))+')';
+  el('descer').disabled=!mission.parked;
+  const message=mission.parked?'Viatura estacionada. Agora desça para sinalizar.':
+    remaining< -7?'Você passou da vaga. Segure Freio / ré para voltar.':
+    remaining<75?'Desacelere e pare na vaga verde, no acostamento.':
+    'Siga pela rodovia rumo à ocorrência.';
+  if(el('route-message').textContent!==message)el('route-message').textContent=message;
+}
+function stepDrive(now){
+  if(!mission||el('missao').hidden)return;
+  if(mission.last&&now-mission.last<24){driveFrame=requestAnimationFrame(stepDrive);return;}
+  const dt=mission.last?Math.min(.12,(now-mission.last)/1000):0;
+  mission.last=now;
+  const inputs=[...driveInputs.values()];
+  const gas=inputs.includes('gas'),brake=inputs.includes('brake');
+  const turn=Number(inputs.includes('right'))-Number(inputs.includes('left'));
+  mission.clock+=dt;
+  const previous=mission.speed;
+  const closeToBay=Math.abs(mission.profile.length-mission.distance)<64&&mission.offset>59;
+  const cruise=closeToBay?11:Math.abs(mission.profile.length-mission.distance)<55?19:34;
+  if(gas&&!brake)mission.speed=previous>cruise?Math.max(cruise,previous-14*dt):Math.min(cruise,Math.max(0,previous)+9.5*dt);
+  else if(brake)mission.speed=Math.max(mission.parked?0:-5,previous-(previous>0?22:5)*dt);
+  else mission.speed=Math.sign(previous)*Math.max(0,Math.abs(previous)-6*dt);
+  if(mission.parked&&!gas)mission.speed=0;
+  mission.steer+=(turn-mission.steer)*(1-Math.exp(-10*dt));
+  if(Math.abs(mission.speed)>.15){
+    const lateralSpeed=Math.min(92,30+Math.abs(mission.speed)*3.2);
+    mission.offset=Math.max(-94,Math.min(101,mission.offset+mission.steer*lateralSpeed*dt*Math.sign(mission.speed)));
+  }
+  const position=mission.distance+mission.speed*dt;
+  mission.distance=Math.max(0,Math.min(mission.profile.length+44,position));
+  if(mission.distance!==position)mission.speed=0;
+  if(!gas&&closeToBay&&Math.abs(mission.profile.length-mission.distance)<=7&&mission.offset>=68&&mission.offset<=100&&(Math.abs(mission.speed)<3||(mission.speed<0&&Math.abs(mission.profile.length-mission.distance)<=4)))mission.speed=0;
+  updateDrive();renderDrive();
+  driveFrame=requestAnimationFrame(stepDrive);
+}
+function toggleDrive(id,action,enabled){
+  if(!mission||el('missao').hidden)return;
+  if(enabled)driveInputs.set(id,action);else driveInputs.delete(id);
+  driveButtons.forEach(button=>button.classList.toggle('pressed',[...driveInputs.values()].includes(button.dataset.drive)));
+}
+driveButtons.forEach(button=>{
+  button.onpointerdown=event=>{
+    event.preventDefault();button.setPointerCapture(event.pointerId);
+    toggleDrive(event.pointerId,button.dataset.drive,true);
+  };
+  button.onpointerup=button.onpointercancel=button.onlostpointercapture=event=>toggleDrive(event.pointerId,button.dataset.drive,false);
+  button.oncontextmenu=event=>event.preventDefault();
+});
+window.addEventListener('keydown',event=>{
+  const key=event.key.length===1?event.key.toLowerCase():event.key;
+  if(driveKeys[key]&&!el('missao').hidden){
+    event.preventDefault();toggleDrive(key,driveKeys[key],true);
+  }
+});
+window.addEventListener('keyup',event=>{
+  const key=event.key.length===1?event.key.toLowerCase():event.key;
+  if(driveKeys[key])toggleDrive(key,driveKeys[key],false);
+});
+window.addEventListener('blur',clearDriveInputs);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)clearDriveInputs();});
+el('descer').onclick=()=>{
+  if(!mission?.parked)return;
+  const {index}=mission;
+  stopDrive();mission=null;
+  el('missao').hidden=true;el('jogo').hidden=false;openPhase(index);window.scrollTo(0,0);
+};
+el('sair-missao').onclick=()=>{
+  stopDrive();mission=null;el('missao').hidden=true;el('entrada').hidden=false;el('nome').focus();
+};
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script></html>
