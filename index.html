@@ -8,21 +8,25 @@
 #missao{max-width:590px;margin:auto;padding:13px;background:#10212b}.drive-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}.drive-top h1{font-size:clamp(1.3rem,5vw,1.8rem);margin:0}.drive-top button{padding:4px 11px;min-height:42px}.drive-stage{position:relative;overflow:hidden;border:1px solid #4d686b;border-radius:13px;background:#314f42}.drive-stage canvas{display:block;width:100%;height:auto;max-height:56dvh;object-fit:fill}.drive-hud{position:absolute;z-index:1;inset:8px 8px auto;display:flex;justify-content:space-between;gap:8px;pointer-events:none}.drive-hud div{background:#091923e8;border:1px solid #72919270;border-radius:9px;padding:6px 10px;font-size:.73rem;color:#bcd5d9}.drive-hud strong{color:#f4fffc;font-size:1.04rem;display:block;line-height:1.1}.drive-progress{height:4px;background:#28424e;margin:7px 0;border-radius:4px;overflow:hidden}.drive-progress span{width:100%;height:100%;display:block;transform:scaleX(0);transform-origin:left;background:#8fe0d3}.drive-message{font-size:.86rem;margin:5px 0 8px;min-height:2.3em}.drive-controls{display:grid;grid-template-columns:1fr 1fr;gap:12px}.drive-keys{display:grid;grid-template-columns:1fr 1fr;gap:6px}.drive-keys button{touch-action:none;user-select:none;-webkit-user-select:none;min-height:54px;padding:5px;line-height:1.05}.drive-keys strong{display:block;font-size:1.16rem;margin-bottom:4px}.drive-keys small{font-size:.67rem;white-space:nowrap;color:inherit}.drive-keys [data-drive=gas]{background:#8fe0d3;color:#142d31;border-color:#8fe0d3}.drive-keys .pressed{background:#ffc266;color:#281c13;border-color:#ffc266}.drive-enter{width:100%;margin-top:8px}.drive-enter:disabled{display:none}.control-help{margin-top:6px;font-size:.75rem}.control-help kbd{font:inherit;color:#dce7ec}@media(pointer:coarse){.control-help{display:none}}
 
 #missao.a-pe{max-width:660px}#missao.a-pe .drive-stage canvas{max-height:none;aspect-ratio:500/420}#missao.a-pe .drive-stage{touch-action:manipulation}.a-pe .grid{display:grid}.grid[hidden]{display:none!important}#missao.a-pe .drive-progress,#missao.a-pe .drive-controls,#missao.a-pe .drive-message,#missao.a-pe .drive-hud,#missao.a-pe .control-help{display:none}#jogo{margin:10px auto 0;max-width:660px}#jogo .layout{display:block}#jogo .controls{display:block}#jogo .tools{grid-template-columns:1fr 1fr}#jogo .brief{display:none}#jogo .tools button{min-height:48px}#jogo .map-wrap{display:none}#jogo .actions .row{flex-wrap:wrap}.drive-stage{transition:aspect-ratio .2s ease}.foot-note{font-size:.79rem;color:#a8c1c9;margin:8px 0 0}.foot-note[hidden]{display:none}
+
+#missao.a-pe .grid{inset:0}.a-pe .grid button{border-color:transparent;transform:none!important}.a-pe .grid button:hover{background:transparent}.drive-stage.impact{outline:2px solid #ff8758}.walk-controls{margin-top:8px;display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.walk-controls button{touch-action:none;user-select:none;font-size:1.2rem;min-height:44px;padding:4px}.walk-controls .pressed{background:#8fe0d3;color:#152c35}#colocar{width:100%;margin-top:8px}#jogo .tools-wrap{display:none}#jogo:has(#modo-recolher[hidden]) .tools-wrap{display:block}
 </style>
 <main><header><span aria-hidden="true"></span><div class="mast-name">PISTA SEGURA<small>SIMULADOR DE SINALIZAÇÃO</small></div></header>
 <section id="entrada" class="card hero"><div class="hero-copy"><div class="tag">Treinamento rodoviário</div><h1>Sinalize a rodovia</h1><p>Organize a sinalização de uma ocorrência e veja como o tráfego reage.</p><form id="login"><label for="nome">Nome do jogador</label><input id="nome" required maxlength="40" autocomplete="given-name" placeholder="Digite seu nome"><button class="primary">Começar treino</button></form></div><figure class="hero-art"><canvas id="capa" width="600" height="466" aria-hidden="true"></canvas><figcaption>Vista aérea da operação</figcaption></figure></section>
 <section id="missao" class="card" hidden>
 <div class="drive-top"><h1 id="route-title"></h1><button id="sair-missao" type="button">Sair</button></div>
-<div class="drive-stage"><div class="drive-hud"><div><strong id="route-distance"></strong>Até a ocorrência</div><div><strong id="route-speed"></strong>Velocidade</div></div><canvas id="route-map" width="760" height="1000" aria-hidden="true"></canvas><div id="grid" class="grid" aria-label="Posições para os cones" hidden></div></div><p class="foot-note" id="foot-note" hidden>Toque na pista. O agente caminha até o ponto e coloca o cone.</p>
+<div class="drive-stage"><div class="drive-hud"><div><strong id="route-distance"></strong>Até a ocorrência</div><div><strong id="route-speed"></strong>Velocidade</div></div><canvas id="route-map" width="760" height="1000" aria-hidden="true"></canvas><div id="grid" class="grid" aria-label="Posições para os cones" hidden></div></div><p class="foot-note" id="foot-note" hidden>Mova o operador até o ponto desejado e confirme a colocação.</p>
 <div class="drive-progress" aria-hidden="true"><span id="route-progress"></span></div><p class="drive-message" id="route-message" role="status"></p>
 <div class="drive-controls"><div class="drive-keys"><button data-drive="left" aria-label="Virar à esquerda"><strong>◀</strong><small>Esquerda</small></button><button data-drive="right" aria-label="Virar à direita"><strong>▶</strong><small>Direita</small></button></div><div class="drive-keys"><button data-drive="brake" aria-label="Frear e dar ré"><strong>▼</strong><small>Freio / ré</small></button><button data-drive="gas" aria-label="Acelerar"><strong>▲</strong><small>Acelerar</small></button></div></div>
+<div class="walk-controls" id="walk-controls" hidden><button data-drive="left" aria-label="Andar à esquerda">◀</button><button data-drive="gas" aria-label="Andar para frente">▲</button><button data-drive="brake" aria-label="Andar para trás">▼</button><button data-drive="right" aria-label="Andar à direita">▶</button></div>
+<button id="colocar" class="primary" type="button" hidden>Colocar cone</button>
 <button type="button" class="primary drive-enter" id="descer" disabled>Descer da viatura</button><p class="control-help"><kbd>W A S D</kbd> ou setas para dirigir.</p>
 </section>
 <section id="jogo" class="card" hidden><div class="layout">
 <div class="map-wrap"><div class="map-caption"><strong id="map-state">RODOVIA EM OPERAÇÃO</strong><span>↑ SENTIDO DO TRÁFEGO</span></div><div class="board"><canvas id="mapa" width="1000" height="840" aria-hidden="true"></canvas></div></div>
 <div class="controls"><div class="brief"><div class="tag" id="fase"></div><h1 id="titulo"></h1><p id="cenario"></p></div>
 <div class="tools-wrap"><div class="row tools" id="tools"><button data-tool="cones" aria-pressed="true">Colocar cone</button><button data-tool="apagar" aria-pressed="false">Apagar</button></div><p class="hint" id="tool-hint">Monte o facão em diagonal, começando pela borda da faixa bloqueada.</p></div>
-<div class="actions"><p id="status" class="hint" role="status"></p><div class="row"><button id="desfazer" class="utility">Desfazer</button><button id="limpar" class="utility">Limpar</button><button id="simular" class="primary">Testar trânsito</button></div><div class="runbar" id="runbar" aria-hidden="true"><span></span></div><section id="resultado" class="result" aria-live="polite" hidden><h2 id="pontos"></h2><div class="metrics"><div><strong id="passaram">0</strong>Passaram</div><div><strong id="mudaram">0</strong>Mudaram de faixa</div><div><strong id="pararam">0</strong>Pararam</div></div><ul id="dicas"></ul><div class="row"><button id="ajustar">Ajustar e repetir</button><button id="proxima" class="primary">Próxima fase</button></div></section><div class="row secondary"><button id="anterior">Fase anterior</button><button id="trocar">Trocar jogador</button></div></div>
+<div class="actions"><p id="status" class="hint" role="status"></p><div class="row"><button id="modo-recolher" type="button" class="utility" aria-pressed="false">Recolher</button><button id="desfazer" class="utility">Desfazer</button><button id="limpar" class="utility">Limpar</button><button id="simular" class="primary">Testar trânsito</button></div><div class="runbar" id="runbar" aria-hidden="true"><span></span></div><section id="resultado" class="result" aria-live="polite" hidden><h2 id="pontos"></h2><div class="metrics"><div><strong id="passaram">0</strong>Passaram</div><div><strong id="mudaram">0</strong>Mudaram de faixa</div><div><strong id="pararam">0</strong>Pararam</div></div><ul id="dicas"></ul><div class="row"><button id="ajustar">Ajustar e repetir</button><button id="proxima" class="primary">Próxima fase</button></div></section><div class="row secondary"><button id="anterior">Fase anterior</button><button id="trocar">Trocar jogador</button></div></div>
 </div></div></section>
 <footer>Simulação didática com critérios fictícios. Em ocorrências reais, siga os procedimentos da equipe responsável.</footer></main>
 <script src="fases.js"></script><script>
@@ -42,7 +46,7 @@ const cells=Array.from({length:24},(_,i)=>{
 });
 const ctx=el('mapa').getContext('2d');
 let selected='cones', pieces={}, cones=[], phaseIndex=0, name='', best={}, running=false, finished=false, frame=0;
-let worker=null, workerTarget=null, parkedPosition=null, incidentRoute=null;
+let worker=null, workerTarget=null, parkedPosition=null, incidentRoute=null, liveLayout=null;
 let history=[], traffic=[], pulse=null, run=null, lastFrame=0, nextArrival=0, arrivalIndex=0;
 const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 function remember(){
@@ -55,7 +59,28 @@ el('nome').value=read('pista-nome','');
 const phase=()=>phases[phaseIndex];
 const storageKey=()=> 'pista-notas:'+name.toLocaleLowerCase('pt-BR');
 const occupied=i=>i===phase().linha*3+phase().faixa;
+function lateralAt(x){
+  const borders=[-105,-23,59,109];
+  const lane=Math.min(2,Math.max(0,Math.floor(x/140)));
+  return borders[lane]+(borders[lane+1]-borders[lane])*(x/140-lane);
+}
+function positionAt(lateral){
+  if(lateral< -23)return (lateral+105)*140/82;
+  if(lateral<59)return 140+(lateral+23)*140/82;
+  return 280+(lateral-59)*140/50;
+}
+function footSpot(event){
+  const bounds=el('grid').getBoundingClientRect();
+  const y=(event.clientY-bounds.top)*384/bounds.height;
+  const meter=worldMeter(y);
+  const [left]=roadView(meter,-105);
+  return {x:Math.max(0,Math.min(419,positionAt(380*(event.clientX-bounds.left)/bounds.width-left-105))),y:Math.max(0,Math.min(383,y))};
+}
 function place(i,event){
+  if(mission?.onFoot&&event.detail){
+    if(!running&&!finished){workerTarget={...footSpot(event),action:'andar'};wake();}
+    return;
+  }
   if(running||finished||workerTarget)return;
   const bounds=el('grid').getBoundingClientRect();
   const row=Math.floor(i/3);
@@ -235,7 +260,8 @@ function draw(cars=traffic,now=performance.now()){
     ctx.strokeStyle='rgba(255,194,102,'+amount+')';ctx.lineWidth=2;
     ctx.beginPath();ctx.arc(roadX(pulse.x,pulse.y),roadY(pulse.y),9+(1-amount)*16,0,Math.PI*2);ctx.stroke();
   }
-  if(!el('jogo').hidden)driveMap.drawImage(el('mapa'),0,0,380,500);
+  if(mission?.onFoot)renderDrive();
+  else if(!el('jogo').hidden)driveMap.drawImage(el('mapa'),0,0,380,500);
 }
 const hero=el('capa').getContext('2d');
 hero.save();
@@ -254,6 +280,7 @@ document.querySelectorAll('[data-tool]').forEach(button=>{
 });
 function update(){
   const a=phase();
+  if(!running)liveLayout=evaluate();
   el('fase').textContent=(preview?'PRÉVIA DE FASE':name+' · FASE '+(phaseIndex+1)+' DE '+phases.length);
   el('titulo').textContent=a.titulo;
   el('cenario').textContent=a.descricao;
@@ -265,6 +292,9 @@ function update(){
   });
   el('status').textContent=running?'Trânsito em movimento…':workerTarget?'Agente em deslocamento…':cones.length+(cones.length===1?' cone colocado':' cones colocados')+' · recorde '+(best[a.id]??0)+'/100';
   el('map-state').textContent=running?'TESTE EM ANDAMENTO':finished?'TESTE CONCLUÍDO':'RODOVIA EM OPERAÇÃO';
+  el('modo-recolher').hidden=!mission?.onFoot;el('modo-recolher').disabled=running||finished;
+  el('colocar').disabled=running||finished;
+  el('colocar').textContent=selected==='apagar'?'Recolher cone':'Colocar cone';
   el('desfazer').disabled=running||finished||Boolean(workerTarget)||!history.length;
   for(const id of ['simular','limpar'])el(id).disabled=running||finished||Boolean(workerTarget);
   el('anterior').disabled=running||phaseIndex===0;
@@ -281,7 +311,10 @@ function openPhase(index){
   updateGround();
   pulse=null;run=null;lastFrame=0;nextArrival=0;arrivalIndex=0;
   const freeLane=1-phase().faixa;
-  traffic=[newCar(freeLane,110),newCar(freeLane,274)];
+  traffic=mission?.onFoot?mission.cars.map(car=>{
+    const lane=car.lateral< -23?0:1;
+    return newCar(lane,phase().linha*48+22+(mission.profile.length+15-car.meter)/.36);
+  }).filter(car=>car.y>0&&car.y<410):[newCar(freeLane,110),newCar(freeLane,274)];
   el('runbar').classList.remove('on');
   el('resultado').hidden=true;draw();update();wake();
 }
@@ -322,10 +355,11 @@ function finish(r,metrics){
   if(!preview){best[phase().id]=Math.max(best[phase().id]??0,r.score);save(storageKey(),best);}
   el('pontos').textContent=r.score+' / 100 pontos';
   const feedback=[
+    mission?.collisions>0&&('No trajeto, foram registrados '+mission.collisions+(mission.collisions===1?' impacto.':' impactos.')),
     !r.taper&&'Monte o facão com pelo menos três cones espaçados, da borda da faixa bloqueada até perto da linha divisória, antes do acidente.',
     r.obstruction&&'Retire os cones da faixa que precisa continuar aberta.',
   ].filter(Boolean);
-  if(!feedback.length)feedback.push('O trânsito simulado mudou de faixa com antecedência e passou pela ocorrência.');
+  if(r.taper&&!r.obstruction)feedback.push('O trânsito simulado mudou de faixa com antecedência e passou pela ocorrência.');
   el('dicas').replaceChildren(...feedback.map(text=>{const item=document.createElement('li');item.textContent=text;return item;}));
   el('proxima').textContent=phaseIndex+1<phases.length?'Próxima fase':'Recomeçar fases';
   el('proxima').hidden=preview&&phaseIndex+1===phases.length;
@@ -337,7 +371,7 @@ function newCar(lane,y=414){
   return {lane,x:70+140*lane,y,color:colors[index%colors.length],speed:75+index%3*9,velocity:78,angle:0,braking:false,observed:false,merged:false,passed:false,stopped:false};
 }
 function wake(){
-  if(!frame&&(!reducedMotion||running||workerTarget)&&!el('jogo').hidden)frame=requestAnimationFrame(trafficFrame);
+  if(!frame&&(!reducedMotion||running||workerTarget||mission?.onFoot)&&!el('jogo').hidden)frame=requestAnimationFrame(trafficFrame);
 }
 function stepWorker(elapsed){
   const dx=workerTarget.x-worker.x,dy=workerTarget.y-worker.y;
@@ -345,6 +379,7 @@ function stepWorker(elapsed){
   const step=distance?Math.min(1,elapsed*310/distance):1;
   worker.x+=dx*step;worker.y+=dy*step;
   if(step<1)return;
+  if(workerTarget.action==='andar'){workerTarget=null;update();return;}
   remember();
   if(workerTarget.action==='cones')cones.push({x:worker.x,y:worker.y});
   else cones.splice(workerTarget.index,1);
@@ -357,6 +392,17 @@ function trafficFrame(now){
   if(lastFrame&&now-lastFrame<26){wake();return;}
   const elapsed=lastFrame?Math.min((now-lastFrame)/1000,run?1:.15):0;
   lastFrame=now;
+  if(mission?.onFoot&&!finished&&!running){
+    const inputs=[...driveInputs.values()];
+    const dx=Number(inputs.includes('right'))-Number(inputs.includes('left'));
+    const dy=Number(inputs.includes('brake'))-Number(inputs.includes('gas'));
+    if(dx||dy){
+      workerTarget=null;
+      const step=elapsed*125/Math.hypot(dx,dy);
+      worker.x=Math.max(0,Math.min(419,worker.x+dx*step));
+      worker.y=Math.max(0,Math.min(383,worker.y+dy*step));
+    }
+  }
   if(workerTarget)stepWorker(elapsed);
   if(run){
     const remaining=4.7-run.elapsed;
@@ -377,13 +423,14 @@ function trafficFrame(now){
 function advanceTraffic(now,dt){
   const a=phase(),openLane=1-a.faixa,obstacle=a.linha*48+22;
   if(now>=nextArrival){
-    const lane=run&&arrivalIndex%2===0?a.faixa:openLane;
-    const arriving=newCar(lane);arriving.observed=Boolean(run);traffic.push(arriving);
+    const lane=(run||mission?.onFoot)&&arrivalIndex%2===0?a.faixa:openLane;
+    const arriving=newCar(lane);arriving.observed=Boolean(run);
+    if(!traffic.some(car=>car.y>375&&Math.abs(car.x-arriving.x)<40))traffic.push(arriving);
     nextArrival=now+(run?640:1450);
   }
   traffic.sort((first,second)=>first.y-second.y);
   for(const [index,car] of traffic.entries()){
-    const test=run?.result;
+    const test=run?.result??(mission?.onFoot?liveLayout:null);
     const canMerge=car.lane===a.faixa&&test&&test.taper&&!test.obstruction;
     const start=test?.taper?test.taper.first.y+18:obstacle+120;
     const end=test?.taper?test.taper.last.y:obstacle+34;
@@ -467,10 +514,10 @@ function startMission(index){
   phaseIndex=index;
   incidentRoute=null;parkedPosition=null;
   el('missao').classList.remove('a-pe');
-  el('grid').hidden=true;el('foot-note').hidden=true;
+  el('grid').hidden=true;el('foot-note').hidden=true;el('walk-controls').hidden=true;el('colocar').hidden=true;
   const preset=missionProfiles[index%missionProfiles.length];
   const profile={...preset,length:preset.length+Math.floor(index/missionProfiles.length)*180};
-  mission={profile,index,distance:0,offset:-64,speed:0,steer:0,last:0,parked:false,clock:0};
+  mission={profile,index,distance:0,offset:-64,speed:0,steer:0,last:0,parked:false,clock:0,cars:[],collisions:0,impactUntil:0,spawnAt:65};
   el('route-title').textContent='Fase '+(index+1)+' · '+profile.name;
   el('route-message').textContent='Segure Acelerar e siga pela rodovia.';
   el('jogo').hidden=true;el('missao').hidden=false;
@@ -491,7 +538,12 @@ function routeCenter(meter,bend){
 function driveCenter(meter){return routeCenter(meter,mission.profile.bend);}
 function roadView(meter,lateral=0){
   const near=meter-mission.distance;
-  return [driveCenter(meter)-driveCenter(mission.distance)+190+lateral,routeView.anchor-near*routeView.scale];
+  const horizontal=driveCenter(meter)-driveCenter(mission.distance)+190+lateral;
+  if(mission.onFoot){
+    const y=phase().linha*48+22+(mission.profile.length+15-meter)/.36;
+    return [horizontal,y*500/384];
+  }
+  return [horizontal,routeView.anchor-near*routeView.scale];
 }
 function drawRibbon(from,to,left,right,fill){
   const g=driveMap;
@@ -514,7 +566,8 @@ function driveLabel(text,meter,lateral,fill){
 function renderDrive(){
   const g=driveMap,{distance,profile,offset,clock}=mission;
   const finish=profile.length;
-  const begin=Math.floor((distance-32)/2)*2,end=begin+124;
+  const begin=Math.floor((mission.onFoot?worldMeter(400)-4:distance-32)/2)*2;
+  const end=mission.onFoot?Math.ceil(worldMeter(-18)/2)*2:begin+124;
   g.fillStyle=profile.sky;g.fillRect(0,0,380,500);
   for(let meter=Math.floor(begin/6)*6;meter<end;meter+=6){
     const random=seeded((meter+4000)*191);
@@ -537,20 +590,24 @@ function renderDrive(){
     const [x,y]=roadView(meter,-114);
     rounded(g,x-4,y-2,8,4,1,'#e9d4b0');
   }
-  for(let index=0;index<5;index++){
-    const span=122,position=distance-30+(((index*33+clock*(index%2?24:18)-distance)%span+span)%span);
-    if(position>=finish-10)continue;
-    const lateral=index%2?18:-64;
-    const [x,y]=roadView(position,lateral);
-    const yaw=Math.atan2(driveCenter(position+2)-driveCenter(position-2),4*routeView.scale);
-    vehicle(g,x,y,colors[index%colors.length],false,yaw,.83);
+  if(mission.onFoot){
+    for(const car of traffic){
+      const [x,y]=roadView(worldMeter(car.y),lateralAt(car.x));
+      vehicle(g,x,y,car.color,false,car.angle??0,.8);
+    }
+  }else{
+    for(const car of mission.cars){
+      const [x,y]=roadView(car.meter,car.lateral);
+      const yaw=Math.atan2(driveCenter(car.meter+2)-driveCenter(car.meter-2),4*routeView.scale);
+      vehicle(g,x,y,car.color,false,yaw,.83);
+    }
   }
   if(finish-distance<88){
     drawRibbon(finish-7,finish+7,65,104,'#356759');
     drawRibbon(finish-7,finish+7,65,67,'#a6ffe2');
     drawRibbon(finish-7,finish+7,102,104,'#a6ffe2');
     for(const edge of [finish-7,finish+7])drawRibbon(edge,edge+2,65,104,'#a6ffe2');
-    driveLabel('ESTACIONE AQUI',finish+10,82,'#a6ffe2');
+    if(!mission.onFoot)driveLabel('ESTACIONE AQUI',finish+10,82,'#a6ffe2');
     const [crashX,crashY]=roadView(finish+15,phase().faixa===1?16:-64);
     vehicle(g,crashX-9,crashY,'#c66b58',false,.9,.68);
     vehicle(g,crashX+12,crashY,'#97a9bb',false,-.6,.68);
@@ -565,6 +622,20 @@ function renderDrive(){
   const [x,y]=roadView(distance,offset);
   vehicle(g,x,y,'#f5f1d8',true,heading+mission.steer*.33,1.12);
   if(Math.floor(clock*3)%2===0)beacon(g,x,y);
+  if(mission.onFoot&&worker){
+    for(const item of cones){
+      const [coneX,coneY]=roadView(worldMeter(item.y),lateralAt(item.x));
+      cone(g,coneX,coneY,28);
+    }
+    const [px,py]=roadView(worldMeter(worker.y),lateralAt(worker.x));
+    rounded(g,px-6,py-8,12,16,4,'#10252d');
+    rounded(g,px-5,py-4,10,8,3,'#f6b943');
+    rounded(g,px-2,py-8,4,5,2,'#fff2c0');
+    if(workerTarget){
+      const [tx,ty]=roadView(worldMeter(workerTarget.y),lateralAt(workerTarget.x));
+      beacon(g,tx,ty);
+    }
+  }
 }
 function updateDrive(){
   const {distance,profile,speed,offset}=mission;
@@ -575,11 +646,40 @@ function updateDrive(){
   el('route-speed').textContent=Math.round(Math.abs(speed)*3.6)+' km/h';
   el('route-progress').style.transform='scaleX('+Math.max(0,Math.min(1,distance/profile.length))+')';
   el('descer').disabled=!mission.parked;
-  const message=mission.parked?'Viatura estacionada. Agora desça para sinalizar.':
+  const hit=mission.clock<mission.impactUntil;
+  el('route-map').parentElement.classList.toggle('impact',hit);
+  const message=hit?'Impacto registrado ('+mission.collisions+'). A viatura parou. Aguarde e retome quando a faixa estiver livre.':mission.parked?'Viatura estacionada. Agora desça para sinalizar.':
     remaining< -7?'Você passou da vaga. Segure Freio / ré para voltar.':
     remaining<75?'Desacelere e pare na vaga verde, no acostamento.':
     'Siga pela rodovia rumo à ocorrência.';
   if(el('route-message').textContent!==message)el('route-message').textContent=message;
+}
+function advanceDriveCars(dt,oldDistance,oldOffset){
+  const m=mission;
+  if(!m.cars.length){
+    m.cars.push({meter:28,lateral:18,speed:17,color:colors[0]},
+      {meter:55,lateral:-64,speed:21,color:colors[1]},
+      {meter:-18,lateral:-64,speed:24,color:colors[2]});
+  }
+  if(m.distance>=m.spawnAt&&m.distance<m.profile.length-36){
+    const lane=Math.floor(m.spawnAt/65)%2;
+    m.cars.push({meter:m.distance-29,lateral:lane?18:-64,speed:lane?19:23,color:colors[m.spawnAt%4]});
+    m.spawnAt+=65;
+  }
+  const separation=4.6;
+  for(const car of m.cars){
+    const oldMeter=car.meter;
+    car.meter+=car.speed*dt;
+    const sameLane=Math.min(Math.abs(m.offset-car.lateral),Math.abs(oldOffset-car.lateral))<19;
+    const before=oldMeter-oldDistance,after=car.meter-m.distance;
+    if(sameLane&&((before>=separation&&after<separation)||(before<=-separation&&after>-separation)||Math.abs(after)<separation)){
+      if(m.clock>=m.impactUntil){m.collisions++;m.impactUntil=m.clock+1.1;}
+      if(before<0){car.meter=m.distance-separation;car.speed=0;}
+      else{m.distance=Math.min(m.distance,car.meter-separation);if(Math.abs(before)<separation)m.offset=oldOffset;}
+      m.speed=0;
+    }
+  }
+  m.cars=m.cars.filter(car=>car.meter>m.distance-50&&car.meter<m.profile.length+20);
 }
 function stepDrive(now){
   if(!mission||el('missao').hidden)return;
@@ -591,6 +691,7 @@ function stepDrive(now){
   const turn=Number(inputs.includes('right'))-Number(inputs.includes('left'));
   mission.clock+=dt;
   const previous=mission.speed;
+  const oldDistance=mission.distance,oldOffset=mission.offset;
   const closeToBay=Math.abs(mission.profile.length-mission.distance)<64&&mission.offset>59;
   const cruise=closeToBay?11:Math.abs(mission.profile.length-mission.distance)<55?19:34;
   if(gas&&!brake)mission.speed=previous>cruise?Math.max(cruise,previous-14*dt):Math.min(cruise,Math.max(0,previous)+9.5*dt);
@@ -606,6 +707,7 @@ function stepDrive(now){
   mission.distance=Math.max(0,Math.min(mission.profile.length+44,position));
   if(mission.distance!==position)mission.speed=0;
   if(!gas&&closeToBay&&Math.abs(mission.profile.length-mission.distance)<=7&&mission.offset>=68&&mission.offset<=100&&(Math.abs(mission.speed)<3||(mission.speed<0&&Math.abs(mission.profile.length-mission.distance)<=4)))mission.speed=0;
+  advanceDriveCars(dt,oldDistance,oldOffset);
   updateDrive();renderDrive();
   driveFrame=requestAnimationFrame(stepDrive);
 }
@@ -639,16 +741,30 @@ el('descer').onclick=()=>{
   const {index,profile,offset,distance}=mission;
   incidentRoute={meter:profile.length,bend:profile.bend,center:routeCenter(distance,profile.bend)};
   parkedPosition={x:280+(offset-59)*140/52,y:phase().linha*48+22+(profile.length+15-distance)/.36};
-  stopDrive();mission=null;
+  stopDrive();mission.onFoot=true;
   enterOnFoot(index);
 };
 function enterOnFoot(index){
   el('missao').classList.add('a-pe');
   el('route-title').textContent=phases[index].titulo;
   el('grid').hidden=false;el('foot-note').hidden=false;el('descer').disabled=true;
+  el('walk-controls').hidden=!mission?.onFoot;el('colocar').hidden=!mission?.onFoot;
   el('missao').hidden=false;el('jogo').hidden=false;
   openPhase(index);
 }
+el('modo-recolher').onclick=()=>{
+  selected=selected==='apagar'?'cones':'apagar';
+  el('modo-recolher').setAttribute('aria-pressed',String(selected==='apagar'));
+  update();
+};
+el('colocar').onclick=()=>{
+  if(running||finished||!worker)return;
+  const index=Math.floor(worker.y/48)*3+Math.floor(worker.x/140);
+  if(occupied(index))return;
+  const nearest=cones.findIndex(point=>Math.hypot(point.x-worker.x,point.y-worker.y)<13);
+  if((selected==='cones'&&(nearest>=0||cones.length>=60))||(selected==='apagar'&&nearest<0))return;
+  workerTarget={...worker,action:selected,index:nearest};stepWorker(0);draw();update();
+};
 el('sair-missao').onclick=()=>{
   stopDrive();mission=null;cancelAnimationFrame(frame);frame=0;
   el('jogo').hidden=true;el('missao').hidden=true;el('entrada').hidden=false;el('nome').focus();
